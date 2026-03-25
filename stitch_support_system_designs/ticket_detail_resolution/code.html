@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ticket Detail - Executive Command</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-tertiary": "#faf8ff",
+                        "error-dim": "#4e0309",
+                        "inverse-surface": "#0b0f10",
+                        "surface-dim": "#cfdce3",
+                        "on-background": "#2a3439",
+                        "surface-container-high": "#e1e9ee",
+                        "surface-tint": "#4f6073",
+                        "primary-fixed": "#d2e4fb",
+                        "tertiary-fixed": "#d6dbfb",
+                        "error": "#9f403d",
+                        "surface": "#f7f9fb",
+                        "inverse-primary": "#d5e7fe",
+                        "on-secondary-container": "#4f5257",
+                        "secondary": "#5c5f64",
+                        "background": "#f7f9fb",
+                        "on-tertiary-container": "#474d67",
+                        "on-tertiary-fixed": "#353b53",
+                        "secondary-fixed": "#e0e2e8",
+                        "on-surface": "#2a3439",
+                        "tertiary-dim": "#4c526c",
+                        "on-surface-variant": "#566166",
+                        "on-error": "#fff7f6",
+                        "tertiary": "#585e78",
+                        "primary-container": "#d2e4fb",
+                        "primary-fixed-dim": "#c4d6ed",
+                        "on-primary-fixed-variant": "#4c5d70",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed-variant": "#595c61",
+                        "outline": "#717c82",
+                        "on-error-container": "#752121",
+                        "surface-container-highest": "#d9e4ea",
+                        "surface-bright": "#f7f9fb",
+                        "outline-variant": "#a9b4b9",
+                        "tertiary-fixed-dim": "#c8cdec",
+                        "secondary-dim": "#505358",
+                        "tertiary-container": "#d6dbfb",
+                        "on-primary": "#f5f8ff",
+                        "on-tertiary-fixed-variant": "#515771",
+                        "secondary-fixed-dim": "#d2d4da",
+                        "primary": "#4f6073",
+                        "on-secondary-fixed": "#3c4044",
+                        "surface-variant": "#d9e4ea",
+                        "on-secondary": "#f7f9ff",
+                        "inverse-on-surface": "#9a9d9f",
+                        "error-container": "#fe8983",
+                        "surface-container-low": "#f0f4f7",
+                        "on-primary-fixed": "#304153",
+                        "primary-dim": "#435467",
+                        "surface-container": "#e8eff3",
+                        "on-primary-container": "#425366",
+                        "secondary-container": "#e0e2e8"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bg-command-gradient {
+            background: linear-gradient(135deg, #4f6073 0%, #435467 100%);
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+        }
+        .ghost-border {
+            outline: 1px solid rgba(169, 180, 185, 0.15);
+        }
+        .custom-scrollbar::-webkit-scrollbar { width: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #d9e4ea; border-radius: 10px; }
+    </style>
+</head>
+<body class="bg-background font-body text-on-surface selection:bg-primary-container">
+<div class="flex min-h-screen">
+<!-- Predicted SideNavBar (Context: Tickets) -->
+<aside class="flex flex-col h-screen sticky left-0 top-0 border-r-0 bg-slate-100 dark:bg-slate-900 w-64 p-4 z-50">
+<div class="mb-8 px-2">
+<div class="flex items-center gap-3">
+<img class="w-8 h-8 rounded-lg object-cover" data-alt="Corporate abstract logo geometric shape" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZbsOMKEOJVilcHSaInpVf2xFUY406mQ_mC3OfqiyyV-OnnSjlXxhovjVMGjy0Y1ZjS_c_Ev0tJ_bAyV1JlcMeSw_tPd3bh8eZoDBtfs1DvngqFkMGwnS9G8DvwAOtxDOcsTG4obFpisfsfJXPbh-hCiwVRY0pXx91HwL1XliGuEAO5bgXCNxqbMXhEG-WOuOZ4JX9SaoCNhBvbzvqqQHLZMmNvs3MasjQ2-apTa6jsVzzvIxFEFBMYT_lk_aQJoj0-lHuGPT3ww"/>
+<div>
+<h1 class="text-lg font-bold text-slate-900 dark:text-white font-headline leading-none">Executive Command</h1>
+<p class="text-[10px] text-slate-500 font-label tracking-widest uppercase mt-1">Enterprise Support</p>
+</div>
+</div>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center gap-3 px-3 py-2.5 text-slate-500 dark:text-slate-400 hover:text-slate-700 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors font-manrope text-sm font-medium tracking-tight" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 bg-white dark:bg-slate-800 text-slate-900 dark:text-white shadow-sm rounded-lg font-manrope text-sm font-medium tracking-tight" href="#">
+<span class="material-symbols-outlined" data-icon="confirmation_number">confirmation_number</span>
+<span>Tickets</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 text-slate-500 dark:text-slate-400 hover:text-slate-700 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors font-manrope text-sm font-medium tracking-tight" href="#">
+<span class="material-symbols-outlined" data-icon="assessment">assessment</span>
+<span>Reports</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 text-slate-500 dark:text-slate-400 hover:text-slate-700 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors font-manrope text-sm font-medium tracking-tight" href="#">
+<span class="material-symbols-outlined" data-icon="admin_panel_settings">admin_panel_settings</span>
+<span>Admin</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 text-slate-500 dark:text-slate-400 hover:text-slate-700 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors font-manrope text-sm font-medium tracking-tight" href="#">
+<span class="material-symbols-outlined" data-icon="store">store</span>
+<span>Stores</span>
+</a>
+</nav>
+<div class="mt-auto pt-4 border-t border-slate-200/50">
+<div class="flex items-center gap-3 p-2">
+<img class="w-8 h-8 rounded-full border border-slate-200" data-alt="User profile portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0ss-yB6a1allhNQndg4_UmEQwD5GX3pjdPIaw3t_Akdw-9Ir35BQK2BbdYm3ZIJ--CH8U1oQbzx7yhcOuda8mwp8rccOjn81mO1gryMCx5a2VFFaUgRzMCwA8AGhbkRomdPX8elRNGYp4eXv6YG-glfQUanNdhwP7D2erQ1tkZRsS_bCE5MmTpODh3ocP_dE2lpuDAbp1uLYyeGqyx0sSNAJV5DppeHkxWYYAYGKat2Bd8oPcauKwpn3BdtbRG5r6ENJw8kQ2gQ"/>
+<div class="flex-1 overflow-hidden">
+<p class="text-sm font-semibold truncate">Alex Chen</p>
+<p class="text-xs text-slate-500">Tier 3 Support</p>
+</div>
+</div>
+</div>
+</aside>
+<main class="flex-1 flex flex-col min-w-0">
+<!-- Predicted TopNavBar -->
+<header class="sticky top-0 z-40 w-full bg-slate-50/80 dark:bg-slate-950/80 backdrop-blur-md border-b border-slate-200/20 dark:border-slate-800/20 flex items-center justify-between px-6 py-3">
+<div class="flex items-center gap-4 flex-1">
+<button class="p-2 hover:bg-surface-container-low rounded-lg">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<div class="flex items-center gap-2">
+<span class="text-xs font-label uppercase tracking-widest text-on-surface-variant">TICKET</span>
+<span class="font-headline font-extrabold text-lg">#INC-94821</span>
+</div>
+<div class="h-4 w-px bg-outline-variant/30"></div>
+<div class="bg-primary-container px-3 py-1 rounded-full flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary relative">
+<span class="absolute inset-0 rounded-full bg-primary animate-ping opacity-75"></span>
+</span>
+<span class="text-xs font-semibold text-on-primary-container">In Progress</span>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-slate-500 hover:text-slate-900 transition-all opacity-90 hover:opacity-100">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 text-slate-500 hover:text-slate-900 transition-all opacity-90 hover:opacity-100">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+<button class="bg-surface-container-highest px-4 py-1.5 rounded-lg text-sm font-semibold transition-all hover:opacity-90">Role Switcher</button>
+</div>
+</header>
+<!-- Page Content -->
+<div class="flex-1 p-8 grid grid-cols-12 gap-8 items-start max-w-[1600px] mx-auto w-full">
+<!-- Left Column: Detailed Info -->
+<div class="col-span-8 space-y-8">
+<!-- Problem Description Hero -->
+<section class="bg-surface-container-lowest p-8 rounded-xl ghost-border">
+<div class="flex justify-between items-start mb-6">
+<h2 class="text-2xl font-headline font-bold">POS Terminal Connectivity Failure</h2>
+<span class="text-sm font-label text-on-surface-variant">CREATED: OCT 24, 14:22 PM</span>
+</div>
+<p class="text-on-surface leading-relaxed text-lg mb-8">
+                            Store #4492 reports that POS Terminal 3 is unable to process transactions. Error code <code class="bg-surface-container-low px-2 py-0.5 rounded text-error font-mono text-sm">ERR_NET_TIMEOUT</code>. Primary router shows green, but the local switch port assigned to this terminal appears inactive. 
+                        </p>
+<div class="grid grid-cols-3 gap-6 pt-6 border-t border-surface-container-low">
+<div>
+<p class="text-[10px] font-label text-on-surface-variant tracking-wider uppercase mb-1">Store Location</p>
+<p class="font-semibold">Denver Central #4492</p>
+<p class="text-sm text-on-surface-variant">1422 Wynkoop St, Denver, CO</p>
+</div>
+<div>
+<p class="text-[10px] font-label text-on-surface-variant tracking-wider uppercase mb-1">Equipment ID</p>
+<p class="font-semibold">NCR-POS-V3-991</p>
+<p class="text-sm text-on-surface-variant">Warranty: Active until 2025</p>
+</div>
+<div>
+<p class="text-[10px] font-label text-on-surface-variant tracking-wider uppercase mb-1">Reported By</p>
+<p class="font-semibold">Marcus J. (Manager)</p>
+<p class="text-sm text-on-surface-variant">+1 (303) 555-0192</p>
+</div>
+</div>
+</section>
+<!-- Ticket History (Asymmetric Timeline) -->
+<section class="space-y-6">
+<h3 class="text-sm font-label text-on-surface-variant uppercase tracking-[0.2em] px-2">Activity Timeline</h3>
+<div class="relative pl-8 space-y-8">
+<!-- Vertical Line -->
+<div class="absolute left-[11px] top-2 bottom-2 w-0.5 bg-surface-container-high"></div>
+<!-- Timeline Items -->
+<div class="relative">
+<div class="absolute -left-8 top-1.5 w-6 h-6 rounded-full bg-primary-container flex items-center justify-center border-4 border-background">
+<span class="material-symbols-outlined text-[14px] text-primary" data-icon="edit">edit</span>
+</div>
+<div class="bg-surface-container-low p-4 rounded-lg ml-2">
+<div class="flex justify-between items-center mb-2">
+<span class="text-xs font-semibold">Alex Chen (System)</span>
+<span class="text-[10px] text-on-surface-variant">2 HOURS AGO</span>
+</div>
+<p class="text-sm text-on-surface-variant">Updated status to <span class="text-primary font-bold">In Progress</span>. Triggered remote diagnostic sequence.</p>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -left-8 top-1.5 w-6 h-6 rounded-full bg-surface-container-high flex items-center justify-center border-4 border-background">
+<span class="material-symbols-outlined text-[14px]" data-icon="forum">forum</span>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-lg ml-2 ghost-border">
+<div class="flex justify-between items-center mb-2">
+<span class="text-xs font-semibold">Store #4492 (Marcus J.)</span>
+<span class="text-[10px] text-on-surface-variant">4 HOURS AGO</span>
+</div>
+<p class="text-sm">We tried swapping the ethernet cable with the one from Terminal 2 but it didn't help. The port on the wall seems cold.</p>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -left-8 top-1.5 w-6 h-6 rounded-full bg-error-container flex items-center justify-center border-4 border-background">
+<span class="material-symbols-outlined text-[14px] text-white" data-icon="report" style="font-variation-settings: 'FILL' 1;">report</span>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-lg ml-2 ghost-border">
+<div class="flex justify-between items-center mb-2">
+<span class="text-xs font-semibold">System Alert</span>
+<span class="text-[10px] text-on-surface-variant">5 HOURS AGO</span>
+</div>
+<p class="text-sm text-error font-medium italic">High Urgency: Multiple failed transaction attempts detected on Terminal 3.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Internal Notes & Actions Area -->
+<section class="bg-surface-container-low p-6 rounded-xl space-y-4">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="lock">lock</span>
+<h3 class="font-headline font-bold text-sm">Internal Workspace</h3>
+</div>
+<textarea class="w-full bg-surface-container-lowest border-0 rounded-lg p-4 text-sm focus:ring-2 focus:ring-primary/20 placeholder:text-outline-variant resize-none" placeholder="Type internal note here..." rows="3"></textarea>
+<div class="flex flex-wrap items-center justify-between gap-4">
+<div class="flex gap-2">
+<button class="flex items-center gap-2 px-4 py-2 bg-surface-container-lowest text-xs font-bold rounded-lg hover:bg-surface-bright transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="attach_file">attach_file</span>
+                                    ATTACH LOGS
+                                </button>
+<button class="flex items-center gap-2 px-4 py-2 bg-surface-container-lowest text-xs font-bold rounded-lg hover:bg-surface-bright transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="person_add">person_add</span>
+                                    TAG AGENT
+                                </button>
+</div>
+<div class="flex gap-3">
+<select class="bg-surface-container-lowest border-0 text-xs font-bold rounded-lg focus:ring-2 focus:ring-primary/20 pr-8">
+<option>Resolved - Network Fixed</option>
+<option>Resolved - HW Replaced</option>
+<option>Closed - Duplicate</option>
+<option>Closed - No Action Needed</option>
+</select>
+<button class="bg-command-gradient text-on-primary px-6 py-2 rounded-lg text-xs font-bold tracking-wider hover:opacity-90 transition-all flex items-center gap-2">
+                                    CLOSE TICKET
+                                    <span class="material-symbols-outlined text-sm" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</button>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Suggestions Sidebar -->
+<aside class="col-span-4 sticky top-[100px] space-y-6">
+<!-- Resolution Recommendations -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden">
+<div class="bg-primary text-on-primary p-4 flex items-center justify-between">
+<h3 class="font-headline font-bold text-sm flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="smart_toy">smart_toy</span>
+                                AI Suggestions
+                            </h3>
+<span class="text-[10px] bg-white/20 px-2 py-0.5 rounded uppercase">94% Confidence</span>
+</div>
+<div class="p-6 space-y-6">
+<div class="space-y-4">
+<p class="text-[10px] font-label text-on-surface-variant tracking-[0.1em] uppercase">Recommended Steps</p>
+<div class="flex gap-3">
+<div class="w-5 h-5 rounded-full bg-primary-container text-primary flex items-center justify-center text-[10px] font-bold shrink-0">1</div>
+<p class="text-xs leading-relaxed">Reset Local Switch Port <span class="font-mono text-[10px] bg-white px-1">GI-0/12</span> via Control Panel.</p>
+</div>
+<div class="flex gap-3">
+<div class="w-5 h-5 rounded-full bg-primary-container text-primary flex items-center justify-center text-[10px] font-bold shrink-0">2</div>
+<p class="text-xs leading-relaxed">Verify VLAN tagging for POS devices in Denver subnet.</p>
+</div>
+<div class="flex gap-3">
+<div class="w-5 h-5 rounded-full bg-primary-container text-primary flex items-center justify-center text-[10px] font-bold shrink-0">3</div>
+<p class="text-xs leading-relaxed">Dispatch local tech if remote reset fails within 5 mins.</p>
+</div>
+</div>
+<div class="pt-6 border-t border-surface-container-high space-y-4">
+<p class="text-[10px] font-label text-on-surface-variant tracking-[0.1em] uppercase">Common Causes</p>
+<div class="flex items-center justify-between">
+<span class="text-xs">IP Conflict</span>
+<div class="h-1.5 w-24 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[70%]"></div>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-xs">Physical Cable Failure</span>
+<div class="h-1.5 w-24 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[45%]"></div>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-xs">Software Hang</span>
+<div class="h-1.5 w-24 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[15%]"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Store Snapshot Module -->
+<div class="bg-surface-container-lowest rounded-xl ghost-border overflow-hidden">
+<div class="relative h-32">
+<img class="w-full h-full object-cover" data-alt="Modern retail storefront exterior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCx4UItszUdNfHyK6jfSMlXa0FNJYVfRV6tm1pLezJbTJH3wI8SmM64zTQmtrTjIb6iOXcRitVZvmVCJ4CEedIG89W9mld6OTHH4xv0iiwUy9NNTCFosAPjiM7bAQHe0g0vdRhfLOgLxDUAy_EOgRSED6HtmBA30f91_qYlkGAYMrImeZtIrvk8Rj-iEhX9Pnh2lh0dSBX09oggVPVeHdf9b8OyrKFhpVfaL5pctgYObV_Vm9icBjzafpUnJoe209AVn0UDSyYauw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-3 left-3 text-white">
+<p class="text-[10px] font-label uppercase">Network Status</p>
+<p class="text-sm font-bold flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-error animate-pulse"></span>
+                                    Partial Outage
+                                </p>
+</div>
+</div>
+<div class="p-4 space-y-3">
+<div class="flex items-center justify-between py-1">
+<span class="text-xs text-on-surface-variant">Active POS</span>
+<span class="text-xs font-bold">5 / 6</span>
+</div>
+<div class="flex items-center justify-between py-1">
+<span class="text-xs text-on-surface-variant">Avg Latency</span>
+<span class="text-xs font-bold">42ms</span>
+</div>
+<div class="flex items-center justify-between py-1">
+<span class="text-xs text-on-surface-variant">Local Support</span>
+<span class="text-xs font-bold">Silver Line Tech</span>
+</div>
+<button class="w-full mt-2 py-2 text-primary text-[10px] font-bold tracking-widest uppercase hover:bg-primary-container rounded transition-colors">
+                                VIEW STORE FULL DASHBOARD
+                            </button>
+</div>
+</div>
+<!-- Priority Badge (System Component) -->
+<div class="bg-error-container/10 border-2 border-error-container/20 rounded-xl p-4 flex items-center gap-4">
+<div class="relative">
+<span class="material-symbols-outlined text-error text-3xl" data-icon="priority_high">priority_high</span>
+<div class="absolute inset-0 bg-error rounded-full animate-ping opacity-20"></div>
+</div>
+<div>
+<p class="text-error font-bold text-sm">Priority Pulse Active</p>
+<p class="text-[10px] text-on-error-container leading-tight">This ticket exceeds target resolution time for Store T1. Monitor closely.</p>
+</div>
+</div>
+</aside>
+</div>
+</main>
+</div>
+</body></html>

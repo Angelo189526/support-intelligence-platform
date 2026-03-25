@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Executive Command - Tickets</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-tertiary": "#faf8ff",
+                        "error-dim": "#4e0309",
+                        "inverse-surface": "#0b0f10",
+                        "surface-dim": "#cfdce3",
+                        "on-background": "#2a3439",
+                        "surface-container-high": "#e1e9ee",
+                        "surface-tint": "#4f6073",
+                        "primary-fixed": "#d2e4fb",
+                        "tertiary-fixed": "#d6dbfb",
+                        "error": "#9f403d",
+                        "surface": "#f7f9fb",
+                        "inverse-primary": "#d5e7fe",
+                        "on-secondary-container": "#4f5257",
+                        "secondary": "#5c5f64",
+                        "background": "#f7f9fb",
+                        "on-tertiary-container": "#474d67",
+                        "on-tertiary-fixed": "#353b53",
+                        "secondary-fixed": "#e0e2e8",
+                        "on-surface": "#2a3439",
+                        "tertiary-dim": "#4c526c",
+                        "on-surface-variant": "#566166",
+                        "on-error": "#fff7f6",
+                        "tertiary": "#585e78",
+                        "primary-container": "#d2e4fb",
+                        "primary-fixed-dim": "#c4d6ed",
+                        "on-primary-fixed-variant": "#4c5d70",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed-variant": "#595c61",
+                        "outline": "#717c82",
+                        "on-error-container": "#752121",
+                        "surface-container-highest": "#d9e4ea",
+                        "surface-bright": "#f7f9fb",
+                        "outline-variant": "#a9b4b9",
+                        "tertiary-fixed-dim": "#c8cdec",
+                        "secondary-dim": "#505358",
+                        "tertiary-container": "#d6dbfb",
+                        "on-primary": "#f5f8ff",
+                        "on-tertiary-fixed-variant": "#515771",
+                        "secondary-fixed-dim": "#d2d4da",
+                        "primary": "#4f6073",
+                        "on-secondary-fixed": "#3c4044",
+                        "surface-variant": "#d9e4ea",
+                        "on-secondary": "#f7f9ff",
+                        "inverse-on-surface": "#9a9d9f",
+                        "error-container": "#fe8983",
+                        "surface-container-low": "#f0f4f7",
+                        "on-primary-fixed": "#304153",
+                        "primary-dim": "#435467",
+                        "surface-container": "#e8eff3",
+                        "on-primary-container": "#425366",
+                        "secondary-container": "#e0e2e8"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb;
+            color: #2a3439;
+        }
+        h1, h2, h3, .font-headline {
+            font-family: 'Manrope', sans-serif;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .glass-effect {
+            backdrop-filter: blur(12px);
+            background-color: rgba(255, 255, 255, 0.8);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<div class="flex min-h-screen">
+<!-- SideNavBar - JSON Execution -->
+<aside class="flex flex-col h-screen sticky left-0 top-0 border-r-0 bg-slate-100 dark:bg-slate-900 w-64 p-4 z-50">
+<div class="mb-8 px-2 flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center text-white shadow-lg overflow-hidden">
+<img alt="Organization Logo" data-alt="Corporate abstract organizational icon logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4C3A_ZxpinRHYMDE_3A0uv9mAFbktgWZAJC_V9r959PytFR7_snBACxwyZ84xXB2vs2yq6_T6lAzy6ZAWB8SR0TqKfBCnNIrhTb5oXGmLabZzNdgGpFOp8k7QKSPXI4FbPbOjtwhbUZOWe0q1iMmoDhh0pDyR-WCiivXlle8JYxoHnoF4BEGebvsR8OC09QS-uUGOcqKRBkXpKaU-Wo1bHihYf3yXSRajLVQCfmlc0Fv6qApn6AqrIDFeIeNRTg6pa2jmI3RkSQ"/>
+</div>
+<div>
+<h1 class="text-lg font-bold text-slate-900 dark:text-white font-headline leading-tight">Executive Command</h1>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant font-semibold">Enterprise Support</p>
+</div>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center gap-3 px-3 py-2 text-slate-500 dark:text-slate-400 hover:text-slate-700 font-manrope text-sm font-medium tracking-tight hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors scale-95 duration-150 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span>Dashboard</span>
+</a>
+<!-- Active State Logic applied to Tickets -->
+<a class="flex items-center gap-3 px-3 py-2 bg-white dark:bg-slate-800 text-slate-900 dark:text-white shadow-sm rounded-lg font-manrope text-sm font-medium tracking-tight transition-colors scale-95 duration-150 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="confirmation_number">confirmation_number</span>
+<span>Tickets</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-500 dark:text-slate-400 hover:text-slate-700 font-manrope text-sm font-medium tracking-tight hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors scale-95 duration-150 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="assessment">assessment</span>
+<span>Reports</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-500 dark:text-slate-400 hover:text-slate-700 font-manrope text-sm font-medium tracking-tight hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors scale-95 duration-150 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="admin_panel_settings">admin_panel_settings</span>
+<span>Admin</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-500 dark:text-slate-400 hover:text-slate-700 font-manrope text-sm font-medium tracking-tight hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors scale-95 duration-150 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="store">store</span>
+<span>Stores</span>
+</a>
+</nav>
+<div class="mt-auto pt-6 border-t border-slate-200/20 dark:border-slate-800/20">
+<div class="flex items-center gap-3 px-2">
+<img alt="User Avatar" class="w-10 h-10 rounded-full object-cover ring-2 ring-white/10" data-alt="Professional user portrait for profile avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdvOcjWCsLJJuM0O0WDFp_GpT6P27OmQoiPoFb9-uQKrQWtOePmRGFWmAP9U7psbla_JYqM4mzgjKXmISC3kuEankJursS31MQZPlCMKQ1FHFtbvCQ-h0QicYkWESQ4gwDxEtIivXb0GTLp4vPe_liP0T63D3Zyt0AlpaO2O8XG7VgiRMyGGnmA0SJ8TN4MYtMlLlgH6J80EDZ8b3zTKPXuEtCTuGBK7PuoNsCEt_1DqqwqRwKM7hMQJ_xMoBAJgMPUtm_w5ktHw"/>
+<div class="flex-1 overflow-hidden">
+<p class="text-sm font-semibold text-slate-900 truncate">Marcus Vance</p>
+<p class="text-xs text-slate-500 truncate">Lead Architect</p>
+</div>
+</div>
+</div>
+</aside>
+<div class="flex-1 flex flex-col min-w-0">
+<!-- TopNavBar - JSON Execution -->
+<header class="sticky top-0 z-40 w-full bg-slate-50/80 dark:bg-slate-950/80 backdrop-blur-md border-b border-slate-200/20 dark:border-slate-800/20 flex items-center justify-between px-6 py-3">
+<div class="flex items-center gap-4 flex-1">
+<h2 class="text-slate-800 dark:text-slate-200 font-manrope text-base font-semibold mr-4">Command Center</h2>
+<div class="relative max-w-md w-full">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-lg" data-icon="search">search</span>
+<input class="w-full bg-surface-container-low border-none rounded-lg pl-10 pr-4 py-2 text-sm focus:ring-2 focus:ring-primary/20 placeholder:text-outline/50" placeholder="Search across all entities..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-all opacity-90 hover:opacity-100">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-all opacity-90 hover:opacity-100">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+<button class="ml-2 px-4 py-1.5 bg-primary text-on-primary font-label text-xs font-bold rounded-lg hover:bg-primary-dim transition-all shadow-sm">
+                        Role Switcher
+                    </button>
+</div>
+</header>
+<!-- Main Content Stage -->
+<main class="flex-1 p-8 space-y-8 overflow-y-auto">
+<!-- Page Header with Contextual Action -->
+<div class="flex items-end justify-between">
+<div>
+<nav class="flex items-center gap-2 mb-2 text-xs font-medium text-on-surface-variant tracking-wider uppercase">
+<span>Operations</span>
+<span class="material-symbols-outlined text-[10px]" data-icon="chevron_right">chevron_right</span>
+<span class="text-primary">Tickets</span>
+</nav>
+<h2 class="text-3xl font-extrabold font-headline tracking-tight text-on-surface">Queue Management</h2>
+<p class="text-on-surface-variant mt-1">42 open incidents requiring immediate attention across 12 regions.</p>
+</div>
+<div class="flex gap-3">
+<button class="bg-surface-container-highest px-4 py-2 rounded-lg font-semibold text-sm hover:bg-surface-variant transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-lg" data-icon="ios_share">ios_share</span>
+                            Export Data
+                        </button>
+<button class="bg-primary text-white px-5 py-2 rounded-lg font-bold text-sm shadow-lg hover:shadow-primary/20 flex items-center gap-2 transition-all">
+<span class="material-symbols-outlined text-lg" data-icon="add">add</span>
+                            Raise Ticket
+                        </button>
+</div>
+</div>
+<!-- Stats Overview - Bento Grid Logic -->
+<div class="grid grid-cols-4 gap-6">
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-transparent shadow-sm hover:shadow-md transition-shadow">
+<p class="label-sm font-label text-[10px] font-bold text-on-surface-variant tracking-widest uppercase mb-2">SLA At Risk</p>
+<div class="flex items-center justify-between">
+<span class="text-3xl font-extrabold font-headline text-error">12</span>
+<div class="bg-error-container/20 text-error-container p-2 rounded-lg">
+<span class="material-symbols-outlined" data-icon="warning">warning</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-transparent shadow-sm hover:shadow-md transition-shadow">
+<p class="label-sm font-label text-[10px] font-bold text-on-surface-variant tracking-widest uppercase mb-2">Unassigned</p>
+<div class="flex items-center justify-between">
+<span class="text-3xl font-extrabold font-headline text-primary">08</span>
+<div class="bg-primary-container/20 text-primary p-2 rounded-lg">
+<span class="material-symbols-outlined" data-icon="person_off">person_off</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-transparent shadow-sm hover:shadow-md transition-shadow">
+<p class="label-sm font-label text-[10px] font-bold text-on-surface-variant tracking-widest uppercase mb-2">Avg. Response</p>
+<div class="flex items-center justify-between">
+<span class="text-3xl font-extrabold font-headline text-on-surface">14m</span>
+<div class="bg-surface-container-high p-2 rounded-lg text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="timer">timer</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-transparent shadow-sm hover:shadow-md transition-shadow">
+<p class="label-sm font-label text-[10px] font-bold text-on-surface-variant tracking-widest uppercase mb-2">Resolved Today</p>
+<div class="flex items-center justify-between">
+<span class="text-3xl font-extrabold font-headline text-tertiary">156</span>
+<div class="bg-tertiary-container/20 text-tertiary p-2 rounded-lg">
+<span class="material-symbols-outlined" data-icon="task_alt">task_alt</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Filters & Controls -->
+<div class="flex items-center gap-4 bg-surface-container-low/50 p-2 rounded-xl backdrop-blur-sm">
+<div class="flex-1 flex gap-2">
+<div class="relative">
+<select class="appearance-none bg-surface-container-lowest border-none pl-4 pr-10 py-2.5 rounded-lg text-sm font-medium focus:ring-1 focus:ring-primary shadow-sm text-on-surface-variant">
+<option>Priority: All</option>
+<option>Critical</option>
+<option>High</option>
+<option>Medium</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none" data-icon="expand_more">expand_more</span>
+</div>
+<div class="relative">
+<select class="appearance-none bg-surface-container-lowest border-none pl-4 pr-10 py-2.5 rounded-lg text-sm font-medium focus:ring-1 focus:ring-primary shadow-sm text-on-surface-variant">
+<option>Status: Active</option>
+<option>Open</option>
+<option>In Progress</option>
+<option>On Hold</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none" data-icon="expand_more">expand_more</span>
+</div>
+<div class="relative">
+<select class="appearance-none bg-surface-container-lowest border-none pl-4 pr-10 py-2.5 rounded-lg text-sm font-medium focus:ring-1 focus:ring-primary shadow-sm text-on-surface-variant">
+<option>Category: All</option>
+<option>Inventory</option>
+<option>Hardware</option>
+<option>Logistics</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none" data-icon="expand_more">expand_more</span>
+</div>
+</div>
+<div class="h-8 w-px bg-outline-variant/30"></div>
+<button class="p-2.5 rounded-lg bg-surface-container-lowest text-on-surface-variant hover:text-primary transition-colors shadow-sm">
+<span class="material-symbols-outlined" data-icon="tune">tune</span>
+</button>
+<button class="p-2.5 rounded-lg bg-surface-container-lowest text-on-surface-variant hover:text-primary transition-colors shadow-sm">
+<span class="material-symbols-outlined" data-icon="refresh">refresh</span>
+</button>
+</div>
+<!-- Tickets Data Table -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm border border-transparent">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low/30">
+<th class="px-6 py-4 text-[10px] font-bold text-on-surface-variant tracking-widest uppercase">ID</th>
+<th class="px-6 py-4 text-[10px] font-bold text-on-surface-variant tracking-widest uppercase">Subject</th>
+<th class="px-6 py-4 text-[10px] font-bold text-on-surface-variant tracking-widest uppercase">Store</th>
+<th class="px-6 py-4 text-[10px] font-bold text-on-surface-variant tracking-widest uppercase text-center">Status</th>
+<th class="px-6 py-4 text-[10px] font-bold text-on-surface-variant tracking-widest uppercase">Created At</th>
+<th class="px-6 py-4 text-[10px] font-bold text-on-surface-variant tracking-widest uppercase text-right">Action</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/10">
+<!-- Ticket 1 -->
+<tr class="hover:bg-surface-bright transition-colors group">
+<td class="px-6 py-5 align-middle">
+<span class="text-xs font-mono font-bold text-primary">#TK-8821</span>
+</td>
+<td class="px-6 py-5 align-middle">
+<div class="max-w-xs">
+<div class="flex items-center gap-2 mb-0.5">
+<div class="w-2 h-2 rounded-full bg-error animate-pulse"></div>
+<p class="text-sm font-bold text-on-surface group-hover:text-primary transition-colors truncate">POS System Failure: Terminal 04</p>
+</div>
+<p class="text-xs text-on-surface-variant truncate">Critical hardware error preventing checkout completion.</p>
+</div>
+</td>
+<td class="px-6 py-5 align-middle">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-outline text-lg" data-icon="location_on">location_on</span>
+<span class="text-xs font-semibold text-on-surface">Store 142 - Chicago DT</span>
+</div>
+</td>
+<td class="px-6 py-5 align-middle text-center">
+<span class="px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-error/10 text-error">Critical</span>
+</td>
+<td class="px-6 py-5 align-middle">
+<span class="text-xs text-on-surface-variant">2 mins ago</span>
+</td>
+<td class="px-6 py-5 align-middle text-right">
+<button class="bg-primary text-on-primary px-4 py-1.5 rounded-lg text-xs font-bold hover:bg-primary-dim transition-all active:scale-95">
+                                        Take Ticket
+                                    </button>
+</td>
+</tr>
+<!-- Ticket 2 -->
+<tr class="hover:bg-surface-bright transition-colors group">
+<td class="px-6 py-5 align-middle">
+<span class="text-xs font-mono font-bold text-primary">#TK-8819</span>
+</td>
+<td class="px-6 py-5 align-middle">
+<div class="max-w-xs">
+<div class="flex items-center gap-2 mb-0.5">
+<div class="w-2 h-2 rounded-full bg-tertiary"></div>
+<p class="text-sm font-bold text-on-surface group-hover:text-primary transition-colors truncate">Inventory Discrepancy: Q3 Audit</p>
+</div>
+<p class="text-xs text-on-surface-variant truncate">Stock counts don't match warehouse export records.</p>
+</div>
+</td>
+<td class="px-6 py-5 align-middle">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-outline text-lg" data-icon="location_on">location_on</span>
+<span class="text-xs font-semibold text-on-surface">Store 008 - Austin North</span>
+</div>
+</td>
+<td class="px-6 py-5 align-middle text-center">
+<span class="px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-primary-container/40 text-primary">Open</span>
+</td>
+<td class="px-6 py-5 align-middle">
+<span class="text-xs text-on-surface-variant">45 mins ago</span>
+</td>
+<td class="px-6 py-5 align-middle text-right">
+<button class="bg-primary text-on-primary px-4 py-1.5 rounded-lg text-xs font-bold hover:bg-primary-dim transition-all active:scale-95">
+                                        Take Ticket
+                                    </button>
+</td>
+</tr>
+<!-- Ticket 3 -->
+<tr class="hover:bg-surface-bright transition-colors group">
+<td class="px-6 py-5 align-middle">
+<span class="text-xs font-mono font-bold text-primary">#TK-8815</span>
+</td>
+<td class="px-6 py-5 align-middle">
+<div class="max-w-xs">
+<div class="flex items-center gap-2 mb-0.5">
+<div class="w-2 h-2 rounded-full bg-secondary"></div>
+<p class="text-sm font-bold text-on-surface group-hover:text-primary transition-colors truncate">Employee Password Reset Request</p>
+</div>
+<p class="text-xs text-on-surface-variant truncate">Locked out of Enterprise portal after 3 attempts.</p>
+</div>
+</td>
+<td class="px-6 py-5 align-middle">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-outline text-lg" data-icon="location_on">location_on</span>
+<span class="text-xs font-semibold text-on-surface">Regional Office - Remote</span>
+</div>
+</td>
+<td class="px-6 py-5 align-middle text-center">
+<span class="px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-secondary-container/50 text-secondary">On Hold</span>
+</td>
+<td class="px-6 py-5 align-middle">
+<span class="text-xs text-on-surface-variant">2 hours ago</span>
+</td>
+<td class="px-6 py-5 align-middle text-right">
+<button class="bg-primary text-on-primary px-4 py-1.5 rounded-lg text-xs font-bold hover:bg-primary-dim transition-all active:scale-95">
+                                        Take Ticket
+                                    </button>
+</td>
+</tr>
+<!-- Ticket 4 -->
+<tr class="hover:bg-surface-bright transition-colors group">
+<td class="px-6 py-5 align-middle">
+<span class="text-xs font-mono font-bold text-primary">#TK-8801</span>
+</td>
+<td class="px-6 py-5 align-middle">
+<div class="max-w-xs">
+<div class="flex items-center gap-2 mb-0.5">
+<div class="w-2 h-2 rounded-full bg-tertiary"></div>
+<p class="text-sm font-bold text-on-surface group-hover:text-primary transition-colors truncate">Network Latency Issues</p>
+</div>
+<p class="text-xs text-on-surface-variant truncate">ISP reporting local outages in the Seattle area.</p>
+</div>
+</td>
+<td class="px-6 py-5 align-middle">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-outline text-lg" data-icon="location_on">location_on</span>
+<span class="text-xs font-semibold text-on-surface">Store 056 - Seattle Bay</span>
+</div>
+</td>
+<td class="px-6 py-5 align-middle text-center">
+<span class="px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-primary-container/40 text-primary">Open</span>
+</td>
+<td class="px-6 py-5 align-middle">
+<span class="text-xs text-on-surface-variant">4 hours ago</span>
+</td>
+<td class="px-6 py-5 align-middle text-right">
+<button class="bg-primary text-on-primary px-4 py-1.5 rounded-lg text-xs font-bold hover:bg-primary-dim transition-all active:scale-95">
+                                        Take Ticket
+                                    </button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination Footer -->
+<div class="flex items-center justify-between">
+<p class="text-xs text-on-surface-variant font-medium">Showing <span class="text-on-surface">1-4</span> of <span class="text-on-surface">42</span> tickets</p>
+<div class="flex items-center gap-2">
+<button class="p-2 rounded-lg bg-surface-container-lowest border border-transparent hover:bg-surface-container-low transition-colors disabled:opacity-30" disabled="">
+<span class="material-symbols-outlined text-sm" data-icon="chevron_left">chevron_left</span>
+</button>
+<button class="px-3.5 py-1.5 rounded-lg bg-primary text-on-primary text-xs font-bold">1</button>
+<button class="px-3.5 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface-variant text-xs font-bold hover:bg-surface-container-low transition-colors">2</button>
+<button class="px-3.5 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface-variant text-xs font-bold hover:bg-surface-container-low transition-colors">3</button>
+<button class="p-2 rounded-lg bg-surface-container-lowest border border-transparent hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>

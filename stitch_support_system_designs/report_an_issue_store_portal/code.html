@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>New Ticket - Store Support</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "secondary-fixed-dim": "#d2d4da",
+              "tertiary-fixed-dim": "#c8cdec",
+              "surface-container-low": "#f0f4f7",
+              "tertiary-container": "#d6dbfb",
+              "surface-tint": "#4f6073",
+              "on-primary": "#f5f8ff",
+              "on-background": "#2a3439",
+              "on-tertiary-fixed-variant": "#515771",
+              "on-surface-variant": "#566166",
+              "on-tertiary": "#faf8ff",
+              "surface-container-lowest": "#ffffff",
+              "on-secondary-container": "#4f5257",
+              "surface": "#f7f9fb",
+              "surface-container": "#e8eff3",
+              "surface-bright": "#f7f9fb",
+              "secondary-fixed": "#e0e2e8",
+              "inverse-primary": "#d5e7fe",
+              "inverse-surface": "#0b0f10",
+              "tertiary-dim": "#4c526c",
+              "secondary": "#5c5f64",
+              "primary-container": "#d2e4fb",
+              "secondary-container": "#e0e2e8",
+              "on-surface": "#2a3439",
+              "primary-fixed": "#d2e4fb",
+              "error-container": "#fe8983",
+              "inverse-on-surface": "#9a9d9f",
+              "surface-container-highest": "#d9e4ea",
+              "on-primary-container": "#425366",
+              "error-dim": "#4e0309",
+              "on-primary-fixed-variant": "#4c5d70",
+              "on-primary-fixed": "#304153",
+              "on-secondary-fixed-variant": "#595c61",
+              "on-tertiary-container": "#474d67",
+              "background": "#f7f9fb",
+              "on-secondary": "#f7f9ff",
+              "error": "#9f403d",
+              "tertiary-fixed": "#d6dbfb",
+              "surface-dim": "#cfdce3",
+              "surface-container-high": "#e1e9ee",
+              "surface-variant": "#d9e4ea",
+              "tertiary": "#585e78",
+              "on-tertiary-fixed": "#353b53",
+              "on-secondary-fixed": "#3c4044",
+              "primary-fixed-dim": "#c4d6ed",
+              "primary-dim": "#435467",
+              "outline-variant": "#a9b4b9",
+              "secondary-dim": "#505358",
+              "on-error-container": "#752121",
+              "outline": "#717c82",
+              "on-error": "#fff7f6",
+              "primary": "#4f6073"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-card {
+        background: rgba(255, 255, 255, 0.8);
+        backdrop-filter: blur(12px);
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+        color: #2a3439;
+      }
+      h1, h2, h3, .brand-text {
+        font-family: 'Manrope', sans-serif;
+      }
+    </style>
+</head>
+<body class="bg-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- SideNavBar Shell -->
+<aside class="h-screen w-64 fixed left-0 top-0 bg-slate-100 dark:bg-slate-900 flex flex-col p-4 space-y-2 z-50">
+<div class="mb-8 px-2 py-4">
+<h1 class="text-xl font-bold text-slate-800 dark:text-white tracking-tight">Store Support</h1>
+<p class="text-[10px] text-on-surface-variant tracking-widest uppercase mt-1 font-semibold opacity-60">ID: #8842-X</p>
+</div>
+<nav class="flex-grow space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors font-manrope text-sm font-medium tracking-tight rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-900 dark:text-white font-bold bg-white dark:bg-slate-800 rounded-lg shadow-sm font-manrope text-sm tracking-tight" href="#">
+<span class="material-symbols-outlined" data-icon="confirmation_number">confirmation_number</span>
+<span>Tickets</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors font-manrope text-sm font-medium tracking-tight rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="store">store</span>
+<span>Store Assets</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors font-manrope text-sm font-medium tracking-tight rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+<span>Knowledge Base</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors font-manrope text-sm font-medium tracking-tight rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span>Settings</span>
+</a>
+</nav>
+<div class="pt-4 border-t border-slate-200/20 space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 transition-colors font-manrope text-sm font-medium tracking-tight" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+<span>Help Center</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 transition-colors font-manrope text-sm font-medium tracking-tight" href="#">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span>Logout</span>
+</a>
+</div>
+</aside>
+<!-- TopNavBar Shell -->
+<header class="fixed top-0 right-0 w-[calc(100%-16rem)] h-16 bg-slate-50/80 dark:bg-slate-950/80 backdrop-blur-md flex justify-between items-center px-8 z-40">
+<div class="flex items-center gap-4">
+<div class="relative">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 material-symbols-outlined text-lg" data-icon="search">search</span>
+<input class="bg-surface-container-low border-none rounded-full py-2 pl-10 pr-4 text-sm w-64 focus:ring-1 focus:ring-primary/20 placeholder:text-on-surface-variant/50" placeholder="Search ticket archives..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-3">
+<button class="relative p-2 text-slate-700 dark:text-slate-200 hover:bg-slate-200/50 rounded-full transition-colors">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-error rounded-full"></span>
+</button>
+<button class="p-2 text-slate-700 dark:text-slate-200 hover:bg-slate-200/50 rounded-full transition-colors">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+</button>
+</div>
+<div class="h-8 w-px bg-outline-variant/20"></div>
+<div class="flex items-center gap-3">
+<div class="text-right">
+<p class="text-xs font-bold text-on-surface">Marcus Chen</p>
+<p class="text-[10px] text-on-surface-variant font-medium">Store Manager</p>
+</div>
+<img alt="Manager Avatar" class="h-9 w-9 rounded-full bg-primary-container p-0.5 border-2 border-surface-container-highest" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkLZwIsMzXMlgnspncu3Pvk_aDdqVcd5M3-ibL0pX5rOGQuVww4HbpdmEnK-hOiPsfYl6Ec_yLURBswZfObfAjIcq1zUCWd9rvHRQTvzqW6yNEdwqATgM1sqYae-Rw2wimKZCUH9J1TmdLC5JylQLhxGb8yU1kKXvgIX-4FGfwyZVeODwZ7N8fPXIpJligh157ziRtbu8QVkj542lxiZ6T-RW9ML50iuJG18sfV-7rylxzGkmfM2ERIMVsCY_4qjDD7I36PAXRxg"/>
+</div>
+</div>
+</header>
+<!-- Main Workspace -->
+<main class="ml-64 pt-16 min-h-screen">
+<div class="max-w-5xl mx-auto px-12 py-12">
+<!-- Breadcrumbs & Heading -->
+<div class="mb-10">
+<nav class="flex items-center gap-2 text-xs font-medium text-on-surface-variant/60 mb-3 tracking-wide">
+<a class="hover:text-primary transition-colors" href="#">Tickets</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-on-surface">New Incident Report</span>
+</nav>
+<h2 class="text-3xl font-extrabold text-on-surface tracking-tight mb-2">Report an Issue</h2>
+<p class="text-on-surface-variant leading-relaxed max-w-2xl">Describe the situation clearly. Critical issues are routed to the 24/7 Rapid Response team immediately.</p>
+</div>
+<div class="grid grid-cols-12 gap-8">
+<!-- Left Column: Form -->
+<div class="col-span-8 space-y-6">
+<!-- 1. Category Selection -->
+<section class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border border-transparent hover:border-outline-variant/10 transition-all">
+<div class="flex items-center gap-3 mb-6">
+<span class="h-8 w-8 rounded bg-primary/5 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]" data-icon="category">category</span>
+</span>
+<h3 class="text-lg font-bold text-on-surface">1. Issue Category</h3>
+</div>
+<div class="grid grid-cols-3 gap-3">
+<button class="flex flex-col items-center justify-center p-5 rounded-lg border-2 border-primary bg-primary/5 text-primary group transition-all">
+<span class="material-symbols-outlined text-2xl mb-2" data-icon="computer">computer</span>
+<span class="text-xs font-bold">Hardware</span>
+</button>
+<button class="flex flex-col items-center justify-center p-5 rounded-lg border-2 border-transparent bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high transition-all">
+<span class="material-symbols-outlined text-2xl mb-2" data-icon="terminal">terminal</span>
+<span class="text-xs font-bold">Software</span>
+</button>
+<button class="flex flex-col items-center justify-center p-5 rounded-lg border-2 border-transparent bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high transition-all">
+<span class="material-symbols-outlined text-2xl mb-2" data-icon="wifi">wifi</span>
+<span class="text-xs font-bold">Network</span>
+</button>
+<button class="flex flex-col items-center justify-center p-5 rounded-lg border-2 border-transparent bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high transition-all">
+<span class="material-symbols-outlined text-2xl mb-2" data-icon="payments">payments</span>
+<span class="text-xs font-bold">POS/Payment</span>
+</button>
+<button class="flex flex-col items-center justify-center p-5 rounded-lg border-2 border-transparent bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high transition-all">
+<span class="material-symbols-outlined text-2xl mb-2" data-icon="inventory_2">inventory_2</span>
+<span class="text-xs font-bold">Inventory</span>
+</button>
+<button class="flex flex-col items-center justify-center p-5 rounded-lg border-2 border-transparent bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high transition-all">
+<span class="material-symbols-outlined text-2xl mb-2" data-icon="more_horiz">more_horiz</span>
+<span class="text-xs font-bold">Other</span>
+</button>
+</div>
+</section>
+<!-- 2. Problem Description -->
+<section class="bg-surface-container-lowest p-8 rounded-xl shadow-sm">
+<div class="flex items-center gap-3 mb-6">
+<span class="h-8 w-8 rounded bg-primary/5 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]" data-icon="edit_note">edit_note</span>
+</span>
+<h3 class="text-lg font-bold text-on-surface">2. Incident Details</h3>
+</div>
+<div class="space-y-6">
+<div>
+<label class="block text-[10px] font-extrabold text-on-surface-variant tracking-widest uppercase mb-2">Subject Title</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg py-3 px-4 focus:ring-1 focus:ring-primary/40 placeholder:text-on-surface-variant/40 text-sm" placeholder="e.g. Register 04 frozen on payment screen" type="text"/>
+</div>
+<div>
+<label class="block text-[10px] font-extrabold text-on-surface-variant tracking-widest uppercase mb-2">Detailed Description</label>
+<textarea class="w-full bg-surface-container-low border-none rounded-lg py-3 px-4 focus:ring-1 focus:ring-primary/40 placeholder:text-on-surface-variant/40 text-sm resize-none" placeholder="Please provide as much context as possible..." rows="5"></textarea>
+</div>
+</div>
+</section>
+<!-- 3. Priority Selection -->
+<section class="bg-surface-container-lowest p-8 rounded-xl shadow-sm">
+<div class="flex items-center gap-3 mb-6">
+<span class="h-8 w-8 rounded bg-primary/5 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]" data-icon="priority_high">priority_high</span>
+</span>
+<h3 class="text-lg font-bold text-on-surface">3. Priority Level</h3>
+</div>
+<div class="flex gap-4">
+<label class="flex-1 cursor-pointer">
+<input class="hidden peer" name="priority" type="radio"/>
+<div class="p-4 rounded-lg border-2 border-transparent bg-surface-container-low text-on-surface-variant peer-checked:border-primary-container peer-checked:bg-primary-container/20 peer-checked:text-primary transition-all text-center">
+<p class="text-xs font-extrabold uppercase tracking-wider">Low</p>
+<p class="text-[10px] opacity-60 mt-1">Minor impact</p>
+</div>
+</label>
+<label class="flex-1 cursor-pointer">
+<input checked="" class="hidden peer" name="priority" type="radio"/>
+<div class="p-4 rounded-lg border-2 border-transparent bg-surface-container-low text-on-surface-variant peer-checked:border-primary-container peer-checked:bg-primary-container/20 peer-checked:text-primary transition-all text-center">
+<p class="text-xs font-extrabold uppercase tracking-wider">Standard</p>
+<p class="text-[10px] opacity-60 mt-1">Normal ops</p>
+</div>
+</label>
+<label class="flex-1 cursor-pointer">
+<input class="hidden peer" name="priority" type="radio"/>
+<div class="p-4 rounded-lg border-2 border-transparent bg-surface-container-low text-on-surface-variant peer-checked:border-error-container peer-checked:bg-error-container/20 peer-checked:text-error transition-all text-center">
+<p class="text-xs font-extrabold uppercase tracking-wider">Critical</p>
+<p class="text-[10px] opacity-60 mt-1">Store shut down</p>
+</div>
+</label>
+</div>
+</section>
+</div>
+<!-- Right Column: Contextual Info & Submit -->
+<div class="col-span-4 space-y-6">
+<!-- Submission Card -->
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-md sticky top-24">
+<div class="flex items-center gap-3 mb-6">
+<span class="h-8 w-8 rounded bg-primary/5 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]" data-icon="attachment">attachment</span>
+</span>
+<h3 class="text-lg font-bold text-on-surface">Finalize</h3>
+</div>
+<!-- 4. File Upload (Simplified) -->
+<div class="mb-8">
+<label class="block text-[10px] font-extrabold text-on-surface-variant tracking-widest uppercase mb-3">Supporting Evidence</label>
+<div class="border-2 border-dashed border-outline-variant/30 rounded-lg p-6 text-center hover:bg-primary/5 hover:border-primary/30 transition-all cursor-pointer">
+<span class="material-symbols-outlined text-3xl text-primary/40 mb-2" data-icon="cloud_upload">cloud_upload</span>
+<p class="text-xs font-medium text-on-surface-variant">Drop images or <span class="text-primary underline">browse</span></p>
+<p class="text-[10px] text-on-surface-variant/50 mt-1">Max 10MB per file</p>
+</div>
+</div>
+<div class="space-y-4">
+<button class="w-full bg-gradient-to-br from-primary to-primary-dim text-on-primary font-manrope font-bold py-4 rounded-lg shadow-lg hover:scale-[1.02] active:scale-95 transition-all flex items-center justify-center gap-2">
+<span>Create Ticket</span>
+<span class="material-symbols-outlined text-lg" data-icon="send">send</span>
+</button>
+<button class="w-full text-on-surface-variant hover:text-on-surface text-xs font-bold transition-colors py-2">
+                                Save as Draft
+                            </button>
+</div>
+<!-- System Status Micro-widget -->
+<div class="mt-10 pt-8 border-t border-outline-variant/10">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-extrabold text-on-surface-variant uppercase tracking-widest">Global Status</span>
+<span class="flex items-center gap-1.5">
+<span class="w-2 h-2 bg-emerald-500 rounded-full animate-pulse"></span>
+<span class="text-[10px] font-bold text-emerald-600">Operational</span>
+</span>
+</div>
+<div class="p-3 bg-surface-container-low rounded-lg">
+<p class="text-[11px] leading-tight text-on-surface-variant">
+                                    Estimated response time for <span class="font-bold text-on-surface">Standard</span> issues: <span class="text-primary font-bold">14 mins</span>.
+                                </p>
+</div>
+</div>
+</div>
+<!-- Helpful Links -->
+<div class="bg-surface-container-low p-6 rounded-xl">
+<h4 class="text-xs font-bold text-on-surface mb-4">Common Solutions</h4>
+<ul class="space-y-3">
+<li>
+<a class="flex items-center gap-3 group" href="#">
+<span class="material-symbols-outlined text-sm text-primary/60 group-hover:text-primary" data-icon="article">article</span>
+<span class="text-xs text-on-surface-variant group-hover:text-primary transition-colors">Resetting Register POS-44</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 group" href="#">
+<span class="material-symbols-outlined text-sm text-primary/60 group-hover:text-primary" data-icon="article">article</span>
+<span class="text-xs text-on-surface-variant group-hover:text-primary transition-colors">Network Patch Procedures</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Success Toast (Hidden by default, for visual demo of UI pattern) -->
+<div class="fixed bottom-8 right-8 pointer-events-none opacity-0 translate-y-4">
+<div class="bg-primary text-on-primary px-6 py-4 rounded-xl shadow-2xl flex items-center gap-4">
+<span class="material-symbols-outlined" data-icon="check_circle">check_circle</span>
+<div>
+<p class="font-bold text-sm">Ticket #8842-X Created</p>
+<p class="text-xs opacity-80">Technicians are reviewing your report.</p>
+</div>
+</div>
+</div>
+</body></html>
