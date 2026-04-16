@@ -1,16 +1,16 @@
 <script>
-import caseView from './views/caseView.vue';
+import loginView from './views/login.vue';
 
 export default {
   components: {
-    caseView
+    loginView
   }
 }
 </script>
 
 <template>
   <v-app>
-    <caseView />
+    <loginView />
   </v-app>
 </template>
 
