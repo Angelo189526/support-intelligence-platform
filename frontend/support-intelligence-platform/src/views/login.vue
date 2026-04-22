@@ -1,4 +1,7 @@
 <script>
+import { useAuthStore } from '../store/auth'
+import { useRouter } from 'vue-router'
+
 export default {
   name: 'loginView',
   data() {
@@ -6,6 +9,29 @@ export default {
       email: '',
       password: '',
       remember: false,
+      loading: false,
+      error: null
+    }
+  },
+  setup() {
+    const authStore = useAuthStore()
+    const router = useRouter()
+    return { authStore, router }
+  },
+  methods: {
+    async handleLogin() {
+      this.loading = true
+      this.error = null
+      
+      const result = await this.authStore.login(this.email, this.password)
+      
+      this.loading = false
+      
+      if (result.success) {
+        this.router.push('/analisis-general')
+      } else {
+        this.error = result.message
+      }
     }
   }
 }
@@ -56,7 +82,8 @@ export default {
               <a href="#" class="text-sm text-blue-600 hover:underline">¿Olvidaste tu contraseña?</a>
             </div>
 
-            <v-btn class="w-full" color="primary" elevation="2">Entrar</v-btn>
+            <v-alert v-if="error" type="error" class="mb-4" density="compact">{{ error }}</v-alert>
+            <v-btn class="w-full" color="primary" elevation="2" :loading="loading" @click="handleLogin">Entrar</v-btn>
           </div>
         </v-card-text>
       </v-card>

@@ -1,4 +1,6 @@
 <script>
+import { useRouter } from 'vue-router'
+
 export default {
   name: 'caseView',
   data() {
@@ -49,7 +51,7 @@ export default {
  
       <div class="space-y-4">
         <h2 class="text-lg font-bold text-gray-800">Casos Recientes (5)</h2>
-   
+      <router-link to="/analisis-detallado">
         <v-card v-for="i in 4" :key="i" class="cursor-pointer hover:shadow-lg bg-white">
         <v-card-text class="p-6">
           <div class="flex justify-between items-start">
@@ -71,6 +73,7 @@ export default {
           </div>
         </v-card-text>
         </v-card>
+        </router-link>
       </div>
       </div>
     </div>

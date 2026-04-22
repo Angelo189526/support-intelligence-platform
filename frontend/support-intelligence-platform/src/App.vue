@@ -1,16 +1,12 @@
 <script>
-import loginView from './views/login.vue';
-
 export default {
-  components: {
-    loginView
-  }
+  name: 'App'
 }
 </script>
 
 <template>
   <v-app>
-    <loginView />
+    <router-view />
   </v-app>
 </template>
 

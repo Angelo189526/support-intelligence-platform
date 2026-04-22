@@ -1,10 +1,14 @@
-from fastapi import FastAPI, Depends
+from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from sqlalchemy.orm import Session
-from .db.database import get_db
-from .db.models import Caso
+from .api import auth  # Importamos tu archivo de rutas
+from .db import models
+from .db.database import engine
 
-app = FastAPI()
+
+models.Base.metadata.create_all(bind=engine)
+
+app = FastAPI(title="Support Intelligence API")
+
 
 app.add_middleware(
     CORSMiddleware,
@@ -14,6 +18,8 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-@app.get("/api/cases")
-def read_cases(db: Session = Depends(get_db)):
-    return db.query(Caso).all()
+app.include_router(auth.router, prefix="/api", tags=["Autenticación"])
+
+@app.get("/")
+def home():
+    return {"message": "Servidor activo"}
